@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions in JS</title>
+</head>
+<body>
+    <h1>Functions in JS</h1>
+    <button onclick="myFunction(10)">ADD</button><br><br>
+    <button onclick="myFunction1(20)">SUB</button>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <script>
+
+       function myFunction(x,y){
+       if(y===undefined)
+       {
+        y=67;
+       }
+       document.getElementById("demo").innerHTML = x+y;
+    }
+
+    function myFunction1(x, y) {
+        if (y === undefined) {
+            y = 1067;
+        }
+        document.getElementById("demo1").innerHTML = x-y;
+    }
+
+    </script>
+</body>
+</html>
